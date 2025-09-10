@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+}
+body{
+    background: rgba(0, 0, 0, 0.6);
+}
+
+svg{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 100vw;
+    height: 100vh;
+}
+
+svg text{
+    font-size: 150px;
+    font-weight: bold;
+    text-transform: uppercase;
+    stroke-width: 1px;
+    stroke: white;
+    fill: rgba(0, 0, 0, 0.1);
+    stroke-linejoin: round;
+    stroke-dasharray: 80;
+    animation: animate 1s linear infinite;
+}
+
+@keyframes animate{
+    100%{
+        stroke-dashoffset: 160;
+    }
+}
